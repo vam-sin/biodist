@@ -1,0 +1,4 @@
+max_t: 100
+num_samples: 100
+grace_period: 10
+reduction_factor: 2

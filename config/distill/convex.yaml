@@ -1,0 +1,6 @@
+fm_name: '[rnafm]'
+fm_is_ft: ???
+kd_type: 'repr'
+kd_loss_name: 'fitnet'
+kd_loss_agg: 'convex'
+kd_loss_alpha: "ray.tune.uniform,(0,1)"

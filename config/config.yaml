@@ -1,0 +1,12 @@
+defaults:
+  - model: ???
+  - task: ???
+  - tune: default
+  - module: baseline
+
+run_id: ${now:%Y%m%d%H%M%S}
+
+hydra:
+  output_subdir: null  
+  run:  
+    dir: .

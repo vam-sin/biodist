@@ -1,0 +1,6 @@
+name: "gbench_cnn"
+kwargs:
+  first_channels: "ray.tune.choice,([16,32,64,128, 256, 512],)"
+  kernel_size: "ray.tune.choice,([3,6,9,12],)"
+  embedding_dim: "ray.tune.choice,([32,64,128],)"
+  dropout: "ray.tune.uniform,(0.0,0.3)"

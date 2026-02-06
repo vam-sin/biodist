@@ -1,0 +1,5 @@
+dataset_name: 'beacon_NoncodingRNAFamily'
+dataset_sname: 'ncRNA'
+task_name: "multiclass"
+num_classes: 13
+batch_size: "ray.tune.choice,([16,32,64],)"

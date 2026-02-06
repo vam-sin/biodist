@@ -1,0 +1,4 @@
+dataset_name: 'beacon_Isoform'
+dataset_sname: 'APA'
+task_name: "regression"
+batch_size: "ray.tune.choice,([16,32,64],)"
